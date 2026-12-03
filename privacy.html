@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typeclock — Privacy Policy</title>
+<style>
+  :root { --ink:#1C2A44; --sub:#5A6680; --accent:#E4002B; --bg:#F2F5FB; --card:#fff; --hair:#D6DEEE; }
+  *{box-sizing:border-box;} body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans",sans-serif;}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 22px 80px;}
+  .brand{color:var(--accent);font-weight:700;} h1{font-size:1.9rem;margin:.2em 0 .1em;}
+  h2{font-size:1.15rem;margin:2em 0 .4em;} .meta{color:var(--sub);font-size:.9rem;margin-bottom:1.6em;}
+  .summary{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:18px 20px;margin:1.5em 0;}
+  a{color:var(--accent);} .foot{margin-top:2.5em;padding-top:1.2em;border-top:1px solid var(--hair);color:var(--sub);font-size:.85rem;} ul{padding-left:1.2em;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="brand">Typeclock</p>
+  <h1>Privacy Policy</h1>
+  <!-- CHECK: set the real dates on publish. -->
+  <p class="meta">Effective date: [publish date] · Last updated: [publish date]</p>
+  <!-- CHECK: written from the code as of 2026-12-03 (12/3 type alignment): SGTelemetry (anonymous events), StoreKit one-time purchase, optional refund-review consent (PurchaseConsent), no App Group; seven settings in the app's UserDefaults. -->
+  <div class="summary"><strong>Your settings stay on your iPhone.</strong> Typeclock has no account and no advertising. It sends limited anonymous usage events to a server operated by the developer. Nothing you set in the app is part of those events.</div>
+
+  <h2>Who we are</h2>
+  <p>Typeclock (“the app”, “we”) is provided by <strong>Softgrove</strong>, an independent developer based in Japan.
+  Contact: <a href="mailto:softgrove@duck.com">softgrove@duck.com</a>.</p>
+
+  <h2>What the app stores on your device</h2>
+  <p>Your clock settings (the face you picked, 12- or 24-hour time, seconds, keep screen on, dim at night, moving the face to protect the screen, and the refund-review setting below) are stored only on your iPhone. The settings you choose for a Home Screen widget are stored by iOS. Settings may be included in your device backups according to your own iCloud or computer backup settings, which are handled by Apple, not by us.</p>
+  <p>Deleting the app removes its settings.</p>
+
+  <h2>Permissions</h2>
+  <p>The app does not ask for access to your photos, camera, location, contacts, or notifications.</p>
+
+  <h2>Anonymous usage analytics</h2>
+  <p>Typeclock sends events for app launches, showing the clock full screen (with the name of the face shown, such as “grid”), tapping a Pro face, Pro offer views, and purchase-related actions such as purchase taps, completed or failed purchases, and restore taps. It also notes when it asks iOS to show the App Store rating prompt. It does not send an event for each second or minute the clock is on screen, or when you change a setting.</p>
+  <p>Each request contains the app identifier (<code>a</code>), app version (<code>v</code>), random installation identifier (<code>d</code>), event name (<code>e</code>), timestamp (<code>t</code>), a flag showing whether the purchase environment is Apple’s test (sandbox) environment (<code>sb</code>), and a small properties object (<code>p</code>). Current properties contain only fixed internal names (such as a face name or a fixed purchase-failure reason), an App Store product identifier, the number of the purchase attempt within the current app session, and a coarse elapsed-time range (for example “2–10s”).</p>
+  <p>The installation identifier is a UUID generated at random on your device. It is not associated with your name, email, an account, the advertising identifier (IDFA), or the device identifier (IDFV). Typeclock does not access IDFA or IDFV. Events are not sent from development builds.</p>
+  <p>We use these events only to understand which features are used and where people stop in the app flow so we can improve Typeclock. We do not use them for advertising or tracking.</p>
+  <!-- CHECK: the next paragraph is inherited from the Pinweave/Stairline policy. Confirm it against the current sg-events Worker code before publishing. -->
+  <p>Cloudflare, Inc. hosts the endpoint as our infrastructure processor. Our Worker does not store source IP addresses, User-Agent headers, raw event bodies, raw timestamps, or raw installation identifiers. It stores daily aggregate counts and a per-day HMAC-SHA-256 hash of the random identifier, salted with the day and app identifier so it changes each day. Cloudflare may process network metadata to deliver and secure its service under its data-processing terms.</p>
+
+  <h2>Purchases and payments</h2>
+  <p>Typeclock Pro is a one-time purchase sold and processed by <strong>Apple</strong> through the App Store. We do not receive or store your payment information. Your purchase is verified on-device through Apple’s StoreKit framework.</p>
+
+  <h2>Optional purchase information sharing for refund reviews</h2>
+  <p>If you turn on “Share purchase status with Apple for refund reviews” in Typeclock’s settings, Typeclock sends the <strong>Apple-signed transaction information</strong> for your Typeclock Pro purchase and your consent choice to a server operated by us. The server verifies Apple’s signature and records the consent choice by Apple’s original transaction identifier.</p>
+  <p>We use this information only to tell Apple, when Apple asks us to review a refund request, whether the purchased features were delivered. We do not receive payment-card details.</p>
+  <p>This sharing is <strong>optional and off by default</strong>. You can withdraw your consent at any time by turning the setting off; Typeclock then sends the updated choice to our server.</p>
+
+  <h2>Network connections</h2>
+  <p>The clock and the widget work offline. When a network is available, Typeclock may send the anonymous usage events described above to a server operated by the developer, and, if you turn on the refund-review setting, the transaction information described above. Apple’s system frameworks also communicate with the App Store for purchases and restoring purchases. The app contains no third-party analytics or advertising SDKs.</p>
+
+  <h2>Children</h2>
+  <p>Typeclock does not ask for or collect names, emails, or other contact details from anyone, including children.</p>
+
+  <h2>For users in the EU/EEA and UK (GDPR)</h2>
+  <!-- CHECK: controller name and postal address copied from the Pinweave/Stairline policy. Confirm they are still current. -->
+  <p><strong>Controller.</strong> Ryosuke Igarashi (Softgrove), Shibuya Dogenzaka Tokyu Bldg. 2F-C, 1-10-8 Dogenzaka,
+  Shibuya-ku, Tokyo 150-0043, Japan. Contact: <a href="mailto:softgrove@duck.com">softgrove@duck.com</a>.</p>
+  <p>The random installation identifier and the usage events described above may be personal data under the GDPR.
+  We process them on the basis of our legitimate interest in understanding and improving the app (Article 6(1)(f) GDPR),
+  and the refund-review information only with your consent (Article 6(1)(a)), which you can withdraw in the settings.
+  If you email us, we use what you send only to answer your request (legitimate interests, Article 6(1)(f) GDPR) and
+  keep it only as long as reasonably needed. You may ask for access or erasure of your correspondence, and you may
+  lodge a complaint with your local data-protection supervisory authority.</p>
+
+  <h2>Changes</h2>
+  <p>If a future version changes what the app sends, we will update this policy before that version is released
+  and change the “Last updated” date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:softgrove@duck.com">softgrove@duck.com</a>.</p>
+
+  <p class="foot">Typeclock is a poster-style desk clock that runs on your device. See the <a href="terms.html">Terms of Use</a>.</p>
+</div>
+</body>
+</html>
